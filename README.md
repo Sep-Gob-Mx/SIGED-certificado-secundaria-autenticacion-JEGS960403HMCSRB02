@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-JEGS960403HMCSRB02
+JEGS960403HMCSRB02
